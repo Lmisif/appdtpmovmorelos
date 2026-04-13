@@ -4,7 +4,7 @@ from datetime import datetime, timedelta
 import time
 
 # Configuración de página
-st.set_page_config(page_title="Turnera Digital - Movilidad", layout="wide")
+st.set_page_config(page_title="Turnera Digital - Dirección de Transporte Público MyT Morelos", layout="wide")
 
 # Estilos CSS para simular Turnera de Banco
 st.markdown("""
@@ -63,7 +63,7 @@ st.subheader(f"📅 Fecha: {datetime.now().strftime('%d/%m/%Y')} | 🕒 Hora Act
 ventanillas = [
     ("V1", "ELVIA MORALES"), ("V2", "JAQUELINE MIRANDA"), 
     ("V3", "MARIANA ENRÍQUEZ"), ("V4", "JUAN ALDANA"),
-    ("V5", "ARIADNA URIOSTEGUI"), ("V6", "JAVIER LÓPEZ"), ("V7", "JANET")
+    ("V5", "ARIADNA URIOSTEGUI"), ("V6", "JAVIER LÓPEZ"), ("V7", "JANET GONZÁLEZ")
 ]
 
 slots_tiempo = generar_slots()
