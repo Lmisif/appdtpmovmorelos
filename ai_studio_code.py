@@ -57,7 +57,7 @@ with st.sidebar.form("nueva_cita"):
         st.success(f"Turno Generado: {nuevo_folio}")
 
 # --- CUERPO PRINCIPAL: PANEL DIGITAL ---
-st.title("🏛️ Sistema de Turnos y Citas - Movilidad")
+st.title("🏛️ Sistema de Turnos y Citas - Dirección de Transporte Público MyT Morelos")
 st.subheader(f"📅 Fecha: {datetime.now().strftime('%d/%m/%Y')} | 🕒 Hora Actual: {datetime.now().strftime('%H:%M')}")
 
 ventanillas = [
